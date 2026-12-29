@@ -7,10 +7,10 @@ the approach broken down, and what I learned from it.
 
 | Difficulty | Solved |
 |---|---|
-| Easy | 1 |
+| Easy | 2 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **1** |
+| **Total** | **2** |
 
 ## How each solution is documented
 
@@ -27,3 +27,4 @@ Every problem file contains:
 | # | Problem | Difficulty | Pattern | Solution |
 |---|---|---|---|---|
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Set | [Explanation](easy/0217-contains-duplicate.md) · [Code](easy/0217-contains-duplicate.py) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Map | [Explanation](easy/0242-valid-anagram.md) · [Code](easy/0242-valid-anagram.py) |
