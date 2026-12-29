@@ -7,10 +7,10 @@ the approach broken down, and what I learned from it.
 
 | Difficulty | Solved |
 |---|---|
-| Easy | 0 |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **0** |
+| **Total** | **1** |
 
 ## How each solution is documented
 
@@ -26,3 +26,4 @@ Every problem file contains:
 
 | # | Problem | Difficulty | Pattern | Solution |
 |---|---|---|---|---|
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Set | [Explanation](easy/0217-contains-duplicate.md) · [Code](easy/0217-contains-duplicate.py) |
