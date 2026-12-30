@@ -8,9 +8,9 @@ the approach broken down, and what I learned from it.
 | Difficulty | Solved |
 |---|---|
 | Easy | 2 |
-| Medium | 0 |
+| Medium | 1 |
 | Hard | 0 |
-| **Total** | **2** |
+| **Total** | **3** |
 
 ## How each solution is documented
 
@@ -28,3 +28,4 @@ Every problem file contains:
 |---|---|---|---|---|
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Set | [Explanation](easy/0217-contains-duplicate.md) · [Code](easy/0217-contains-duplicate.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Map | [Explanation](easy/0242-valid-anagram.md) · [Code](easy/0242-valid-anagram.py) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash Map | [Explanation](medium/0049-group-anagrams.md) · [Code](medium/0049-group-anagrams.py) |
